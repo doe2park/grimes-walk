@@ -1,0 +1,12 @@
+{
+  "software": "GaussianSplats3D 0.4.7",
+  "format": "KSplat compression level 2",
+  "sourceCount": 8214,
+  "sphericalHarmonicsDegree": 0,
+  "splatCount": 8214,
+  "sourceBytes": 460398,
+  "outputBytes": 203248,
+  "sourceSha256": "a07fb775424e30626f2d4ad00cebb7b185cb95bde0c3e4c6947b6e193d5125fb",
+  "outputSha256": "b667c9f5fa7bac00f75551a371ccbf4dcaa81a470d3e77894bf8ff48ef209c24",
+  "method": "Lossy browser derivative: quantized centers, scales, rotations, color and retained spherical harmonics; alpha threshold 1. Source PLY is unchanged. No scene-coordinate transform."
+}

@@ -1,0 +1,23 @@
+{
+ "schema": "grimes-local-captures/1",
+ "note": "Published list of the captures in this bundle (same schema as the research repository file).",
+ "captures": [
+  {
+   "date": "2026-11-29",
+   "label": "Nov 29, 2026 · provisional",
+   "short": "Nov 29",
+   "notice": "29 Nov 2026 walk with an Insta360 X5 (360° video). Gaussian model trained from that walk; experimental appearance layer, not a measurement. Placement on the BIM is provisional, not surveyed. BIM services are the design model.",
+   "defaultFloor": "L1",
+   "floors": {
+    "L1": {
+     "name": "Level 1",
+     "photo": "capture-local/grimes-L1-2026-11-29-x5-dense/panoramas/manifest.json",
+     "registration": "capture-local/grimes-L1-2026-11-29-x5-dense/registration.json"
+    }
+   },
+   "gaussian": {
+    "path": "work/gaussian-building/2026-11-29/cells/20261203T124018/index.json"
+   }
+  }
+ ]
+}

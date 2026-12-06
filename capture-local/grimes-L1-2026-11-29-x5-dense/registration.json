@@ -1,0 +1,14 @@
+{
+  "rotationYDegrees": 0.0,
+  "translation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scale": 1,
+  "status": "project-frame-provisional",
+  "registrationKind": "identity: stations already in the BIM viewer frame",
+  "label": "provisional, not surveyed",
+  "captureDate": "2026-11-29",
+  "level": "ALL"
+}
