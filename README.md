@@ -22,7 +22,7 @@ Level 1 lobby when the link has no `at=`. The Gaussian model files stay here (`w
 
 ## Base layer files (19 Dec 2026)
 
-`work/gaussian-building/2026-11-29/cells/20261203T124018/base.json` and the two `base-*.ksplat` files beside it are the
+`work/gaussian-building/2026-11-29/cells/20261203T124018/base.json` and the two `base-<Gaussians>-<hash>.ksplat` files beside it are the
 lightest level of every cell of that folder's `index.json`, merged in advance into one file (desktop: 1,174,191 Gaussians;
 phones: 499,999). They are made by `twin/build-base.mjs` of the main repository (branch `codex/campus-twin-v2`), not by
 `build_walk_bundle.py`: after regenerating this repository, run that tool again and add its output here. A page that asks
