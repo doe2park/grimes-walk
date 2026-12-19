@@ -19,3 +19,12 @@ Rights and use: see `/Graduate-Project/rights.html`.
 `/Graduate-Project/scan-compare.html?view=overlay&capture=2026-11-29&mode=splat&floors=all&style=lens`, which opens in the
 Level 1 lobby when the link has no `at=`. The Gaussian model files stay here (`work/gaussian-building/...`) and on
 `/grimes-walk-views/`; the main page loads them from these two sites. The other files of the former bundle are no longer used.
+
+## Base layer files (19 Dec 2026)
+
+`work/gaussian-building/2026-11-29/cells/20261203T124018/base.json` and the two `base-*.ksplat` files beside it are the
+lightest level of every cell of that folder's `index.json`, merged in advance into one file (desktop: 1,174,191 Gaussians;
+phones: 499,999). They are made by `twin/build-base.mjs` of the main repository (branch `codex/campus-twin-v2`), not by
+`build_walk_bundle.py`: after regenerating this repository, run that tool again and add its output here. A page that asks
+for the base layer (`scan-splat.html?base=1`) reads them only if they match `index.json`; without them it merges the cell
+files in the browser, as before. Nothing else on this site refers to them.
